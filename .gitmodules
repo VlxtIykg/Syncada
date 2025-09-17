@@ -1,0 +1,6 @@
+[submodule "Gobbler"]
+	path = Gobbler
+	url = https://github.com/VlxtIykg/Gobbler.git
+[submodule "Verso"]
+	path = Verso
+	url = https://github.com/VlxtIykg/Verso.git
